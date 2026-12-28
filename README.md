@@ -4,10 +4,6 @@
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/marina-herrera-4718a6325">
-  <img src="https://img.shields.io/badge/LinkedIn-18181B?style=for-the-badge&logo=linkedin&logoColor=C084FC"/>
-</a>
-
 <a href="mailto:herreramoreiira@gmail.com">
   <img src="https://img.shields.io/badge/Email-18181B?style=for-the-badge&logo=gmail&logoColor=FB7185"/>
 </a>
